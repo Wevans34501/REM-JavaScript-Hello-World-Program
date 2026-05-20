@@ -1,0 +1,4 @@
+//REM JavaScript Hello World Program
+console.log('Hello World');
+alert("Hello,World!");
+document.write('Hello,World!');
